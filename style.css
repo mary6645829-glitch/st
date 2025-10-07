@@ -1,0 +1,37 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.card {
+    width: 450px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+section {
+    text-align: center;
+}
+
+.image {
+    height: 300px;
+    padding: 24px;
+    background-color: rgb(65, 102, 133);
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    border-radius: 16px;
+}
+
+section {
+    text-align: center;
+}
+
+.button {
+    height: 44px;
+    width: 100%;
+    background-color: black;
+    color: white;
+    margin-bottom: 48px;
+}
